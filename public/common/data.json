@@ -1,0 +1,524 @@
+[
+  {
+    "template": "template1",
+    "tasks": [
+      {
+        "id": 1,
+        "text": "Project kick off",
+        "type": "summary",
+        "start": "2025-09-06",
+        "end": "2025-09-07",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "Resource / Efforts Booking",
+        "docToRaise": "Quality Test Reports",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "1"
+      },
+      {
+        "id": 2,
+        "text": "Documentation",
+        "type": "task",
+        "start": "2020-08-02",
+        "end": "2020-08-06",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 1,
+        "constraint": "FF",
+        "projectWork": "RM Link",
+        "docToRaise": "Work Orders",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "6"
+      },
+      {
+        "id": 3,
+        "text": "Semi FG",
+        "type": "task",
+        "start": "2020-08-02",
+        "end": "2020-08-02",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 1,
+        "constraint": "FF",
+        "projectWork": "RM Link",
+        "docToRaise": "Work Orders",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "8"
+      },
+      {
+        "id": 4,
+        "text": "RM -steel Bar",
+        "type": "task",
+        "start": "2020-08-11",
+        "end": "2020-08-12",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "Regular Project Work",
+        "docToRaise": "Delivery Challans",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "44"
+      },
+      {
+        "id": 5,
+        "text": "Project kick off",
+        "type": "task",
+        "start": "2020-08-09",
+        "end": "2020-08-13",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "FG/WIP Production",
+        "docToRaise": "Invoices and AR",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "66"
+      },
+      {
+        "id": 6,
+        "text": "Semi FG",
+        "type": "task",
+        "start": "2020-08-18",
+        "end": "2020-08-19",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 5,
+        "constraint": "FF",
+        "projectWork": "Regular Project Work",
+        "docToRaise": "Purchase Indents",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "65"
+      },
+      {
+        "id": 7,
+        "text": "Project kick off",
+        "type": "task",
+        "start": "2020-08-15",
+        "end": "2020-08-17",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "Resource / Efforts Booking",
+        "docToRaise": "Invoices and AR",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "65"
+      },
+      {
+        "id": 8,
+        "text": "Project kick off",
+        "type": "task",
+        "start": "2025-08-11",
+        "end": "2025-08-14",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "Regular Project Work",
+        "docToRaise": "Purchase Indents",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "65"
+      },
+      {
+        "id": 9,
+        "text": "Project kick off",
+        "type": "task",
+        "start": "2020-08-19",
+        "end": "2020-08-29",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "Manufacturing Items List",
+        "docToRaise": "Payment Vouchers - Advance / Travel",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "65"
+      },
+      {
+        "id": 10,
+        "text": "PFG - Turbine",
+        "type": "task",
+        "start": "2020-08-29",
+        "end": "2020-08-30",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 3,
+        "constraint": "FF",
+        "projectWork": "Regular Project Work",
+        "docToRaise": "Purchase Indents",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "65"
+      },
+      {
+        "id": 11,
+        "text": "Semi FG",
+        "type": "task",
+        "start": "2020-08-19",
+        "end": "2020-08-21",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "Regular Project Work",
+        "docToRaise": "Purchase Indents",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "65"
+      },
+      {
+        "id": 12,
+        "text": "Semi FG",
+        "type": "task",
+        "start": "2020-08-15",
+        "end": "2020-08-19",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "RM Link",
+        "docToRaise": "Work Orders",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "65"
+      }
+    ],
+    "columns": [
+      {
+        "id": "id",
+        "header": "ID",
+        "align": "center"
+      },
+      {
+        "id": "text",
+        "header": "Tasks"
+      },
+      {
+        "id": "type",
+        "header": "Type of Tasks"
+      },
+      {
+        "id": "start",
+        "header": "Start Date",
+        "align": "center"
+      },
+      {
+        "id": "end",
+        "header": "End Date",
+        "align": "center"
+      },
+      {
+        "id": "plandays",
+        "header": "Planned Days",
+        "align": "center"
+      },
+      {
+        "id": "resources",
+        "header": "Resources"
+      },
+      {
+        "id": "predcsr",
+        "header": "Predecessor",
+        "align": "center"
+      },
+      {
+        "id": "constraint",
+        "header": "Contraint Type"
+      },
+      {
+        "id": "projectWork",
+        "header": "Type of Project Work"
+      },
+      {
+        "id": "docToRaise",
+        "header": "Type of Documents to raise"
+      },
+      {
+        "id": "subcontractor",
+        "header": "Subcontractors"
+      },
+      {
+        "id": "where",
+        "header": "Where?"
+      },
+      {
+        "id": "BdgtValue",
+        "header": "Budgeted Value",
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "template": "template2",
+    "tasks": [
+      {
+        "id": 1,
+        "text": "Project kick off",
+        "type": "task",
+        "start": "2020-11-06",
+        "end": "2020-11-07",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "Resource / Efforts Booking",
+        "docToRaise": "Quality Test Reports",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "1"
+      },
+      {
+        "id": 2,
+        "text": "Documentation",
+        "type": "task",
+        "start": "2020-08-02",
+        "end": "2020-08-06",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "RM Link",
+        "docToRaise": "Work Orders",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "6"
+      },
+      {
+        "id": 3,
+        "text": "Semi FG",
+        "type": "task",
+        "start": "2020-08-02",
+        "end": "2020-08-02",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 2,
+        "constraint": "FF",
+        "projectWork": "RM Link",
+        "docToRaise": "Work Orders",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "8"
+      },
+      {
+        "id": 4,
+        "text": "RM -steel Bar",
+        "type": "task",
+        "start": "2020-08-11",
+        "end": "2020-08-12",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "Regular Project Work",
+        "docToRaise": "Delivery Challans",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "44"
+      },
+      {
+        "id": 5,
+        "text": "Project kick off",
+        "type": "task",
+        "start": "2020-08-09",
+        "end": "2020-08-13",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "FG/WIP Production",
+        "docToRaise": "Invoices and AR",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "66"
+      },
+      {
+        "id": 6,
+        "text": "Semi FG",
+        "type": "task",
+        "start": "2020-08-18",
+        "end": "2020-08-19",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "Regular Project Work",
+        "docToRaise": "Purchase Indents",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "65"
+      },
+      {
+        "id": 7,
+        "text": "Project kick off",
+        "type": "task",
+        "start": "2020-08-15",
+        "end": "2020-08-17",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "Resource / Efforts Booking",
+        "docToRaise": "Invoices and AR",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "65"
+      },
+      {
+        "id": 8,
+        "text": "Project kick off",
+        "type": "task",
+        "start": "2025-08-11",
+        "end": "2025-08-14",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "Regular Project Work",
+        "docToRaise": "Purchase Indents",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "65"
+      },
+      {
+        "id": 9,
+        "text": "Project kick off",
+        "type": "task",
+        "start": "2020-08-19",
+        "end": "2020-08-29",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "Manufacturing Items List",
+        "docToRaise": "Payment Vouchers - Advance / Travel",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "65"
+      },
+      {
+        "id": 10,
+        "text": "PFG - Turbine",
+        "type": "task",
+        "start": "2020-08-29",
+        "end": "2020-08-30",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "Regular Project Work",
+        "docToRaise": "Purchase Indents",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "65"
+      },
+      {
+        "id": 11,
+        "text": "Semi FG",
+        "type": "task",
+        "start": "2020-08-19",
+        "end": "2020-08-21",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "Regular Project Work",
+        "docToRaise": "Purchase Indents",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "65"
+      },
+      {
+        "id": 12,
+        "text": "Semi FG",
+        "type": "task",
+        "start": "2020-08-15",
+        "end": "2020-08-19",
+        "plandays": "0",
+        "resources": "Nitya",
+        "predcsr": 0,
+        "constraint": "FF",
+        "projectWork": "RM Link",
+        "docToRaise": "Work Orders",
+        "subcontractor": "NA",
+        "where": "Onsite",
+        "BdgtValue": "65"
+      }
+    ],
+    "columns": [
+      {
+        "id": "id",
+        "header": "ID",
+        "align": "center"
+      },
+      {
+        "id": "text",
+        "header": "Tasks"
+      },
+      {
+        "id": "type",
+        "header": "Type of Tasks"
+      },
+      {
+        "id": "start",
+        "header": "Start Date",
+        "align": "center"
+      },
+      {
+        "id": "end",
+        "header": "End Date",
+        "align": "center"
+      },
+      {
+        "id": "plandays",
+        "header": "Planned Days",
+        "align": "center"
+      },
+      {
+        "id": "resources",
+        "header": "Resources"
+      },
+      {
+        "id": "predcsr",
+        "header": "Predecessor",
+        "align": "center"
+      },
+      {
+        "id": "constraint",
+        "header": "Contraint Type"
+      },
+      {
+        "id": "projectWork",
+        "header": "Type of Project Work"
+      },
+      {
+        "id": "docToRaise",
+        "header": "Type of Documents to raise"
+      },
+      {
+        "id": "subcontractor",
+        "header": "Subcontractors"
+      },
+      {
+        "id": "where",
+        "header": "Where?"
+      },
+      {
+        "id": "BdgtValue",
+        "header": "Budgeted Value",
+        "align": "center"
+      }
+    ]
+  }
+]

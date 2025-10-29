@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+
+
+.wx-table-wrapper.x2-dnsr36 {
+  display: flex;
+  flex-direction: column;
+  border-right: var(--wx-gantt-border);
+  overflow-x: scroll;
+  position: relative;
+  flex: 0 0 1000px !important;
+  /* override inline flex */
+  overflow-y: auto !important;
+}
+
+.wx-gantt.x2-1dzadpy {
+  width: 100%;
+}
+
+.wx-layout.x2-1dzadpy {
+  display: flex;
+  max-height: 100%;
+  max-width: 100%;
+  background-color: var(--wx-background);
+  overflow: hidden;
+  outline: none;
+  height: 100%;
+}
+
+input[type="file"] {
+  display: none;
+}
+
+.custom-file-upload {
+  border: 1px solid #ccc;
+  display: inline-block;
+  padding: 6px 12px;
+  cursor: pointer;
+  background-color: #6465682b;
+  color: black;
+  font-weight: bold;
+  margin-bottom: 10px;
+  margin-left: 10px;
+  margin-top: 10px;
+}
+
+
+.table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 37%;
+  border: 3px solid #000000;
+
+}
+
+
+th, td {
+  border: 1px solid black;
+}
+
+.div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

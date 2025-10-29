@@ -1,0 +1,66 @@
+[
+  {
+    "actions": [
+      {
+        "key": "ac1",
+        "type": "select",
+        "label": "Actions",
+        "options": [
+          { "id": "task", "label": "Task" },
+          { "id": "summary", "label": "Summary" },
+          { "id": "milestone", "label": "Milestone" }
+        ]
+      },
+      {
+        "key": "ac2",
+        "type": "select",
+        "label": "Actions",
+        "options": [
+          { "id": "task", "label": "Task" },
+          { "id": "summary", "label": "Summary" },
+          { "id": "milestone", "label": "Milestone" }
+        ]
+      },
+      {
+        "key": "ac3",
+        "type": "select",
+        "label": "Actions",
+        "options": [
+          { "id": "task", "label": "Task" },
+          { "id": "summary", "label": "Summary" },
+          { "id": "milestone", "label": "Milestone" }
+        ]
+      },
+      {
+        "key": "ac4",
+        "type": "select",
+        "label": "Actions",
+        "options": [
+          { "id": "task", "label": "Task" },
+          { "id": "summary", "label": "Summary" },
+          { "id": "milestone", "label": "Milestone" }
+        ]
+      },
+      {
+        "key": "ac5",
+        "type": "select",
+        "label": "Actions",
+        "options": [
+          { "id": "task", "label": "Task" },
+          { "id": "summary", "label": "Summary" },
+          { "id": "milestone", "label": "Milestone" }
+        ]
+      },
+      {
+        "key": "ac6",
+        "type": "select",
+        "label": "Actions",
+        "options": [
+          { "id": "task", "label": "Task" },
+          { "id": "summary", "label": "Summary" },
+          { "id": "milestone", "label": "Milestone" }
+        ]
+      }
+    ]
+  }
+]

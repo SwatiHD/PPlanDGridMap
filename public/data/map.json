@@ -1,0 +1,24 @@
+[
+  {
+    "columns": [
+      {
+        "ActouchFields": "materialSelection"
+      },
+      {
+        "ActouchFields": "tubeCutting"
+      },
+      {
+        "ActouchFields": "milling"
+      },
+      {
+        "ActouchFields": "Shaping"
+      },
+      {
+        "ActouchFields": "fixtureSetup"
+      },
+      {
+        "ActouchFields": "frameFinishing"
+      }
+    ]
+  }
+]

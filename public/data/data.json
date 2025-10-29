@@ -1,0 +1,188 @@
+[
+  {
+    "template": "template1",
+    "tasks": [
+      {
+        "id": 1,
+        "text": "Manufacturing",
+        "type": "summary",
+        "start": "2025-09-06",
+        "end": "2025-09-07"
+      },
+      {
+        "id": 2,
+        "text": "Cars",
+        "type": "task",
+        "start": "2020-08-02",
+        "end": "2020-08-06"
+      },
+      {
+        "id": 3,
+        "text": "Construction",
+        "type": "task",
+        "start": "2020-08-02",
+        "end": "2020-08-02"
+      }
+    ],
+    "columns": [
+      {
+        "id": "id",
+        "header": "ID",
+        "align": "center"
+      },
+      {
+        "id": "text",
+        "header": "Item"
+      },
+      {
+        "id": "type",
+        "header": "Revenue"
+      },
+      {
+        "id": "start",
+        "header": "Start Date",
+        "align": "center"
+      },
+      {
+        "id": "end",
+        "header": "End Date",
+        "align": "center"
+      }
+    ],
+    "editorShape": [
+      {
+        "key": "id",
+        "type": "number",
+        "label": "ID",
+        "config": { "placeholder": "Add ID" }
+      },
+      {
+        "key": "text",
+        "type": "text",
+        "label": "Project Activity",
+        "config": { "placeholder": "Add activity" }
+      },
+      {
+        "key": "type",
+        "type": "select",
+        "label": "Revenue",
+        "options": [
+          { "id": "task", "label": "Task" },
+          { "id": "summary", "label": "Summary" },
+          { "id": "milestone", "label": "Milestone" }
+        ],
+        "config": { "placeholder": "Add Planned Days" }
+      },
+      {
+        "key": "start",
+        "type": "date",
+        "label": "Start Date",
+        "config": { "placeholder": "Add Planned Days" }
+      },
+      {
+        "key": "end",
+        "type": "date",
+        "label": "End Date",
+        "config": { "placeholder": "Add Planned Days" }
+      }
+    ],
+    "taskTypes": [
+      { "id": "task", "label": "Task" },
+      { "id": "summary", "label": "Summary task" },
+      { "id": "milestone", "label": "Milestone" }
+    ]
+  },
+  {
+    "template": "template1",
+    "tasks": [
+      {
+        "id": 1,
+        "text": "Manufacturing",
+        "type": "summary",
+        "start": "2025-09-06",
+        "end": "2025-09-07"
+      },
+      {
+        "id": 2,
+        "text": "Cars",
+        "type": "task",
+        "start": "2020-08-02",
+        "end": "2020-08-06"
+      },
+      {
+        "id": 3,
+        "text": "Construction",
+        "type": "task",
+        "start": "2020-08-02",
+        "end": "2020-08-02"
+      }
+    ],
+    "columns": [
+      {
+        "id": "id",
+        "header": "ID",
+        "align": "center"
+      },
+      {
+        "id": "text",
+        "header": "Item"
+      },
+      {
+        "id": "type",
+        "header": "Revenue"
+      },
+      {
+        "id": "start",
+        "header": "Start Date",
+        "align": "center"
+      },
+      {
+        "id": "end",
+        "header": "End Date",
+        "align": "center"
+      }
+    ],
+    "editorShape": [
+      {
+        "key": "id",
+        "type": "number",
+        "label": "ID",
+        "config": { "placeholder": "Add ID" }
+      },
+      {
+        "key": "text",
+        "type": "text",
+        "label": "Project Activity",
+        "config": { "placeholder": "Add activity" }
+      },
+      {
+        "key": "type",
+        "type": "select",
+        "label": "Revenue",
+        "options": [
+          { "id": "task", "label": "Task" },
+          { "id": "summary", "label": "Summary" },
+          { "id": "milestone", "label": "Milestone" }
+        ],
+        "config": { "placeholder": "Add Planned Days" }
+      },
+      {
+        "key": "start",
+        "type": "date",
+        "label": "Start Date",
+        "config": { "placeholder": "Add Planned Days" }
+      },
+      {
+        "key": "end",
+        "type": "date",
+        "label": "End Date",
+        "config": { "placeholder": "Add Planned Days" }
+      }
+    ],
+    "taskTypes": [
+      { "id": "task", "label": "Task" },
+      { "id": "summary", "label": "Summary task" },
+      { "id": "milestone", "label": "Milestone" }
+    ]
+  }
+]
